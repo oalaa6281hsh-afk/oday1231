@@ -1,177 +1,98 @@
-  <html doctype>    * {
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء موقع إلكتروني بالذكاء الاصطناعي</title>
     <style>
-      <head>
-    box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-    }
-
-    body {
-        font-family: 'Cairo', sans-serif;
-        background-color: var(--bg-light);
-        color: var(--text-dark);
-        line-height: 1.8;
-    }
-
-    /* شريط الترويسة العلوي */
-    .top-banner {
-        background: linear-gradient(135deg, var(--secondary), var(--primary), var(--accent));
-        color: var(--white);
-        padding: 40px 20px;
-        text-align: center;
-        border-bottom-left-radius: 30px;
-        border-bottom-right-radius: 30px;
-        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.2);
-    }
-
-    .badge {
-        display: inline-block;
-        background-color: rgba(255, 255, 255, 0.2);
-        padding: 6px 18px;
-        border-radius: 50px;
-        font-size: 0.95rem;
-        font-weight: 700;
-        margin-bottom: 15px;
-        backdrop-filter: blur(5px);
-    }
-
-    .top-banner h1 {
-        font-size: 2.3rem;
-        font-weight: 800;
-        margin-bottom: 15px;
-    }
-
-    /* بطاقة الإشراف والإعداد */
-    .credits-box {
-        background-color: var(--white);
-        color: var(--text-dark);
-        max-width: 650px;
-        margin: 20px auto 0;
-        padding: 15px 25px;
-        border-radius: 15px;
-        display: flex;
-        justify-content: space-around;
-        flex-wrap: wrap;
-        gap: 15px;
-        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-        font-weight: 700;
-        font-size: 1.1rem;
-    }
-
-    .credits-box span {
-        color: var(--primary);
-    }
-
-    /* حاوية المحتوى الرئيسية */
-    .container {
-        max-width: 1000px;
-        margin: 40px auto;
-        padding: 0 20px;
-    }
-
-    .intro-card {
-        background: var(--white);
-        padding: 30px;
-        border-radius: 20px;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-        margin-bottom: 35px;
-        border-right: 6px solid var(--primary);
-    }
-
-    .intro-card h2 {
-        color: var(--primary);
-        margin-bottom: 10px;
-        font-size: 1.6rem;
-    }
-
-    /* شبكة الخطوات والصور */
-    .steps-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
-        gap: 25px;
-        margin-bottom: 40px;
-    }
-
-    .step-card {
-        background: var(--white);
-        border-radius: 20px;
-        overflow: hidden;
-        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
-        transition: transform 0.3s ease;
-        display: flex;
-        flex-direction: column;
-    }
-
-    .step-card:hover {
-        transform: translateY(-5px);
-    }
-
-    .step-card img {
-        width: 100%;
-        height: 220px;
-        object-fit: cover;
-        border-bottom: 3px solid var(--accent);
-    }
-
-    .step-content {
-        padding: 25px;
-        flex-grow: 1;
-    }
-
-    .step-number {
-        background-color: var(--primary);
-        color: var(--white);
-        width: 35px;
-        height: 35px;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 50%;
-        font-weight: 800;
-        margin-left: 10px;
-    }
-
-    .step-content h3 {
-        display: inline-block;
-        color: var(--secondary);
-        font-size: 1.3rem;
-        margin-bottom: 12px;
-    }
-
-    .step-content p {
-        color: var(--text-muted);
-        font-size: 1rem;
-    }
-
-    /* قسم الخلاصة */
-    .summary-box {
-        background: linear-gradient(to left, #eff6ff, #dbeafe);
-        border: 2px dashed var(--primary);
-        border-radius: 20px;
-        padding: 25px;
-        text-align: center;
-    }
-
-    .summary-box h3 {
-        color: var(--secondary);
-        margin-bottom: 10px;
-    }
-
-    footer {
-        text-align: center;
-        padding: 25px;
-        background-color: var(--text-dark);
-        color: var(--white);
-        margin-top: 50px;
-        font-size: 0.95rem;
-    }
-
-    @media (max-width: 600px) {
-        .steps-grid {
-            grid-template-columns: 1fr;
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
         }
-        .top-banner h1 {
-            font-size: 1.7rem;
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
         }
-    }
-</style>
+        .header-names {
+            background-color: #2c3e50;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+        h1 {
+            color: #2980b9;
+            text-align: center;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #16a085;
+            margin-top: 25px;
+        }
+        ul {
+            background-color: #f9fbfb;
+            padding: 20px 40px;
+            border-radius: 8px;
+            border-right: 4px solid #16a085;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- بداية الدرس بالأسماء المطلوبة -->
+        <div class="header-names">
+            إعداد وتقديم: ميس ساره وعدي علاء
+        </div>
+
+        <h1>كيفية إنشاء موقع إلكتروني بمساعدة الذكاء الاصطناعي</h1>
+
+        <p>
+            أصبح إنشاء المواقع الإلكترونية اليوم أسهل وأسرع من أي وقت مضى بفضل تقنيات الذكاء الاصطناعي، حيث يمكنك بناء موقع متكامل في دقائق معدودة دون الحاجة لخبرة برمجية عميقة.
+        </p>
+
+        <h2>خطوات إنشاء الموقع:</h2>
+        <ul>
+            <li><strong>تحديد فكرة الموقع:</strong> اكتب وصفاً واضحاً لهدف الموقع (متجر إلكتروني، مدونة تعليمية، موقع شخصي) والأقسام التي تحتاجها.</li>
+            <li><strong>اختيار أداة الذكاء الاصطناعي:</strong> استخدم منصات بناء المواقع بالذكاء الاصطناعي (مثل Wix ADI أو Framer AI) أو اطلب من نماذج المحادثة كتابة الكود البرمجي مباشرة.</li>
+            <li><strong>توليد التصميم والمحتوى:</strong> يقوم الذكاء الاصطناعي باقتراح الألوان، وتنسيق الصفحات، وكتابة النصوص، وتوليد الصور المناسبة لمجال موقعك.</li>
+            <li><strong>التعديل والتخصيص:</strong> راجع النتيجة النهائية، وعدّل النصوص أو الصور والألوان لتتناسب مع ذوقك وهويتك.</li>
+            <li><strong>النشر على الإنترنت:</strong> اربط موقعك باسم نطاق (Domain) واستضافة، ثم اضغط على زر النشر ليصبح متاحاً للجميع.</li>
+        </ul>
+
+        <h2>مميزات استخدام الذكاء الاصطناعي في التصميم:</h2>
+        <ul>
+            <li>توفير الوقت والجهد بشكل كبير.</li>
+            <li>تقليل التكاليف المادية مقارنة بالبرمجة التقليدية.</li>
+            <li>الحصول على تصاميم عصرية ومتجاوبة مع الهواتف الذكية تلقائياً.</li>
+        </ul>
+
+        <div class="footer">
+            تم تصميم هذا الدرس التعليمي باستخدام HTML و CSS
+        </div>
+    </div>
+
+</body>
+</html>
+  
