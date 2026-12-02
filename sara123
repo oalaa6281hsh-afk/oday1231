@@ -1,0 +1,175 @@
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: 'Cairo', sans-serif;
+        background-color: var(--bg-light);
+        color: var(--text-dark);
+        line-height: 1.8;
+    }
+
+    /* شريط الترويسة العلوي */
+    .top-banner {
+        background: linear-gradient(135deg, var(--secondary), var(--primary), var(--accent));
+        color: var(--white);
+        padding: 40px 20px;
+        text-align: center;
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 30px;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.2);
+    }
+
+    .badge {
+        display: inline-block;
+        background-color: rgba(255, 255, 255, 0.2);
+        padding: 6px 18px;
+        border-radius: 50px;
+        font-size: 0.95rem;
+        font-weight: 700;
+        margin-bottom: 15px;
+        backdrop-filter: blur(5px);
+    }
+
+    .top-banner h1 {
+        font-size: 2.3rem;
+        font-weight: 800;
+        margin-bottom: 15px;
+    }
+
+    /* بطاقة الإشراف والإعداد */
+    .credits-box {
+        background-color: var(--white);
+        color: var(--text-dark);
+        max-width: 650px;
+        margin: 20px auto 0;
+        padding: 15px 25px;
+        border-radius: 15px;
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        gap: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        font-weight: 700;
+        font-size: 1.1rem;
+    }
+
+    .credits-box span {
+        color: var(--primary);
+    }
+
+    /* حاوية المحتوى الرئيسية */
+    .container {
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+
+    .intro-card {
+        background: var(--white);
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        margin-bottom: 35px;
+        border-right: 6px solid var(--primary);
+    }
+
+    .intro-card h2 {
+        color: var(--primary);
+        margin-bottom: 10px;
+        font-size: 1.6rem;
+    }
+
+    /* شبكة الخطوات والصور */
+    .steps-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+        gap: 25px;
+        margin-bottom: 40px;
+    }
+
+    .step-card {
+        background: var(--white);
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+        transition: transform 0.3s ease;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .step-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .step-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-bottom: 3px solid var(--accent);
+    }
+
+    .step-content {
+        padding: 25px;
+        flex-grow: 1;
+    }
+
+    .step-number {
+        background-color: var(--primary);
+        color: var(--white);
+        width: 35px;
+        height: 35px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        font-weight: 800;
+        margin-left: 10px;
+    }
+
+    .step-content h3 {
+        display: inline-block;
+        color: var(--secondary);
+        font-size: 1.3rem;
+        margin-bottom: 12px;
+    }
+
+    .step-content p {
+        color: var(--text-muted);
+        font-size: 1rem;
+    }
+
+    /* قسم الخلاصة */
+    .summary-box {
+        background: linear-gradient(to left, #eff6ff, #dbeafe);
+        border: 2px dashed var(--primary);
+        border-radius: 20px;
+        padding: 25px;
+        text-align: center;
+    }
+
+    .summary-box h3 {
+        color: var(--secondary);
+        margin-bottom: 10px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        background-color: var(--text-dark);
+        color: var(--white);
+        margin-top: 50px;
+        font-size: 0.95rem;
+    }
+
+    @media (max-width: 600px) {
+        .steps-grid {
+            grid-template-columns: 1fr;
+        }
+        .top-banner h1 {
+            font-size: 1.7rem;
+        }
+    }
+</style>
